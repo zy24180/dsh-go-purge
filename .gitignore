@@ -1,0 +1,13 @@
+# 运行时与本地数据
+.sync/
+node_modules/
+*.log
+state.json
+update-check.json
+patch-backup/
+backups/
+.DS_Store
+
+# 安装产物与临时目录
+.inst-test/
+*.tgz
